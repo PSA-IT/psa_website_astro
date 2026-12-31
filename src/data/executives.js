@@ -17,19 +17,19 @@ export const executives = [
     name: 'John H. Stephenson, M.D., FASA',
     title: 'Chair and Medical Director',
     photo: '/img/bios/dr_stephenson.jpg',
-    bio: ["This is where the bio for Dr. Stephenson will be. We can also remove the Education and Credentials listed below"],
+    //bio: ["This is where the bio for Dr. Stephenson will be. We can also remove the Education and Credentials listed below"],
   },
   {
     name: 'Julius Hamilton, M.D.',
     title: 'President',
     photo: '/img/bios/dr_hamilton.jpg',
-    bio: ["This is where the bio for Dr. Hamilton will be. We can also remove the Education and Credentials listed below"],
+    //bio: ["This is where the bio for Dr. Hamilton will be. We can also remove the Education and Credentials listed below"],
   },
   {
     name: 'David Moore, M.D.',
     title: 'Secretary/Treasurer; Chief of Clinical Operations',
     photo: '/img/bios/dr_moore.jpg',
-    bio: ["This is where the bio for Dr. Moore will be. We can also remove the Education and Credentials listed below"],
+    //bio: ["This is where the bio for Dr. Moore will be. We can also remove the Education and Credentials listed below"],
   },
   {
     name: 'Lynn Epps',
@@ -37,6 +37,6 @@ export const executives = [
     photo: '/img/bios/lynn_epps.jpg',
     email: 'lynn.epps@psa-online.net',
     ext: '100',
-    bio: ["This is where the bio for Lynn will be. We can also remove the Education and Credentials listed below"],
+    //bio: ["This is where the bio for Lynn will be. We can also remove the Education and Credentials listed below"],
   },
 ];

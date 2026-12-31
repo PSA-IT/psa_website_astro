@@ -18,6 +18,7 @@ const board = [
   ['Chair and Medical Director', 'John H. Stephenson, M.D., FASA'],
   ['President', 'Julius Hamilton, M.D.'],
   ['Secretary/Treasurer', 'David Moore, M.D.'],
+  ['Chief Operations Officer', 'Lynn Epps'],
 ];
 
 const leadership = [
@@ -108,12 +109,11 @@ const office = [
     <div class="wrap split leadership">
       <h2>Leadership</h2>
       <div>
-        <h3>Board of Directors</h3>
+        <h3>Executive Team</h3>
         <dl class="roles">
-          {board.map(([role, name]) => {
-            const p = person(name);
-            return (<div><dt>{role}</dt><dd>{p.href ? <a href={p.href}>{name}</a> : name}</dd></div>);
-          })}
+          {board.map(([role, name]) => (
+            <div><dt>{role}</dt><dd><a href={`/leadership/${slugFor(name)}`}>{name}</a></dd></div>
+          ))}
         </dl>
         <h3 class="next">Clinical Leadership</h3>
         <dl class="roles">
@@ -197,7 +197,7 @@ const office = [
           </div>
           <div>
             <h4>Lead APP</h4>
-            <ul><li>Laura Stanley, AGACNP</li></ul>
+            <ul><li>Laura Stanley, RN, MSN, ACNP</li></ul>
           </div>
         </div>
       </div>

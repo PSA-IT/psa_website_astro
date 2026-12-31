@@ -273,8 +273,9 @@
       "undergraduate": "Vanderbilt University, Nashville, TN",
       "medicalSchool": "Medical College of Georgia, Augusta, GA",
       "residency": [
-        "Georgia Baptist Medical Center (General Surgery), Atlanta, GA",
-        "Emory University (Anesthesiology), Atlanta, GA"
+        "Emory University (Anesthesiology), Atlanta, GA",
+        "Georgia Baptist Medical Center (General Surgery), Atlanta, GA"
+        
       ],
       "fellowship": "Emory University (Cardiac Anesthesiology), Atlanta, GA",
       "boardCertifications": [
@@ -428,8 +429,9 @@
       "graduateStudies": "Georgetown University Medical School, Washington DC",
       "medicalSchool": "Georgetown University Medical School, Washington DC",
       "residency": [
-        "Rush University Medical Center, Chicago, IL (General Surgery)",
-        "Rush University Medical Center, Chicago, IL (Anesthesiology)"
+        "Rush University Medical Center, Chicago, IL (Anesthesiology)",
+        "Rush University Medical Center, Chicago, IL (General Surgery)"
+        
       ],
       "boardCertifications": [
         "American Board of Anesthesiology",
@@ -476,12 +478,17 @@
           "Society of Cardiovascular Anesthesiologists",
           "Alpha Omega Alpha Honor Medical Society"
         ],
-        "otherActivities": [
-          "Secretary/Treasurer, Physician Specialists in Anesthesia",
+        "otherActivities": {
+          "current": [
+          "Secretary/Treasurer, Physician Specialists in Anesthesia"
+          
+          ],
+          "past": [
           "Chair, Physician Recruitment Committee", 
           "Section Chief, Thoracic Anesthesia",
           "Section Chief, Non-OR Anesthesia"
-        ],
+          ]
+        },
         "awards": [
           "2025 Castle Connolly Top Doctor"
         ]
@@ -591,7 +598,6 @@
             "current": [
                 "Medical Director, Physician Specialists in Anesthesia",
                 "Chair, Department of Anesthesia, Emory Saint Joseph’s Hospital",
-                "Fellow of the American Board of Anesthesiologists",
                 "Compliance Officer, Physician Specialists in Anesthesia",
                 "Member, Medical Executive Committee, Emory Saint Joseph's Hospital",
                 "Recipient, E. Napier Burson, Jr. MD, Award of Physician Distinction, Emory Saint Joseph’s"
@@ -610,7 +616,8 @@
         "awards": [
           "2025 Emory Saint Joseph's Hospital E. Napier “Buck” Burson, Jr., MD, Physician Award of Distinction",
           "Saint Joseph’s Health System Mercy Legacy Society (2025)",
-          "2022, 2023, 2024, 2025 Atlanta Magazine Top Doctor"
+          "2022, 2023, 2024, 2025 Atlanta Magazine Top Doctor",
+          "Fellow of the American Society of Anesthesiologists (FASA)"
         ]
     },
     
